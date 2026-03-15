@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CryptionAI
+
+CryptionAI is a professional cryptocurrency analysis web application powered by InsForge and Gemini AI. It provides real-time market data, smart AI-driven insights, and global macro analysis to help you make informed trading decisions.
+
+## Features
+
+- **Professional Dashboard:** Real-time price charts with volatility and RSI indicators.
+- **Smart Analysis:** AI-powered "Bullish/Bearish" signals with confidence scores and key drivers.
+- **Market Explorer:** Sortable table of top cryptocurrencies with advanced filtering.
+- **News Feed:** Aggregated crypto news with sentiment analysis (Positive/Negative/Neutral).
+- **Global Macro:** Fear & Greed Index and global market cap dominance metrics.
+- **User Accounts:** Secure authentication and profile management via InsForge.
+
+## Tech Stack
+
+- **Frontend:** Next.js 15 (App Router), React 19, Tailwind CSS
+- **Database & Auth:** InsForge (PostgreSQL, Auth)
+- **AI:** Google Gemini 2.5 Flash Lite (via InsForge SDK)
+- **Visualization:** Recharts
+- **Icons:** Lucide React
 
 ## Getting Started
 
-First, run the development server:
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/Swelo-ui/CryptionAI.git
+    cd CryptionAI
+    ```
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+3.  **Environment Setup:**
+    Create a `.env.local` file with your InsForge credentials:
+    ```env
+    NEXT_PUBLIC_INSFORGE_URL=your_project_url
+    NEXT_PUBLIC_INSFORGE_ANON_KEY=your_anon_key
+    ```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+4.  **Run the development server:**
+    ```bash
+    npm run dev
+    ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+5.  Open [http://localhost:3000](http://localhost:3000) to view the app.
 
-## Learn More
+## License
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
